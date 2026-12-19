@@ -1,86 +1,97 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
-    <meta charset="UTF-8">  
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Boutique Elizeu</title>
-    
-    
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
     <header>
         <h1>Boutique Elizeu</h1>
-         <nav>
-
+        <nav aria-label="Menu principal">
             <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="sapatos.html">Sapatos</a></li>
-            <li><a href="roupas.html">Roupas</a></li>
-            <li><a href="sobre.html">Sobre Nós</a></li>
-            <li><a href="Contactos">Contactos</a></li>
-           
+                <li><a href="index.html" aria-current="page">Início</a></li>
+                <li><a href="sapatos.html">Sapatos</a></li>
+                <li><a href="roupas.html">Roupas</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="contacto.html">Contactos</a></li>
             </ul>
         </nav>
-        <p>Uma loja para deixar os nossos cleintes bem charmoso😎😎</p>
-        <img src="fb863a94aaffd5b1db3c9f3677fae934.jpg" class ="img "alt=""
-        width="500" height="600" object-fit="fill">
-       
+        <p>Uma loja para deixar os nossos clientes bem charmosos 😎😎</p>
+        <img class="banner" src="IMAGENS/fb863a94aaffd5b1db3c9f3677fae934.jpg"
+             alt="Camisetas de várias marcas disponíveis na Boutique Elizeu">
     </header>
 
-    <main>
-        <h1>Seja Bem Vindo ao Boutique Elizeu</h1>
+    <main id="conteudo" tabindex="-1">
+        <h1>Seja Bem-Vindo à Boutique Elizeu</h1>
 
         <section>
-            <h2>Ajuda-te a se sentir mas Elegante!</h2>
-
-            <p>Somos um Boutique para que os nossos clientes<br>
-            ou pessoas novas sentem gomados ao vestir as nossas roupas.</p>
-
+            <h2>Ajudamos-te a sentir mais elegante!</h2>
+            <p>Somos uma boutique para que os nossos clientes
+            e pessoas novas se sintam bem ao vestir as nossas roupas.</p>
         </section>
 
         <section>
-            <h2>Por que escolher o Nosso Boutique?</h2>
-
-            <p>Porque nós temos boas peças de<br> roupas que combinam para qualuer ocasião.🫡🫡</p>
-
-        </section>
-            <h2>O que temos para voces?</h2>
-
-        <section>
-            <h2>Temos Roupas como:</h2>
-            <p>Fotos para ocasião😎:120&euro;.</p>
-            <img src="modern-men-fashion-retail-boutique-store_670382-83757.avif" alt=""
-             width="500" height="400" >
-
-             <p>Calças: 16 &euro;</p>
-             <img src="OIP.webp" alt="" height="400" width="500">
-             <p>Bermudas: 8&euro;</p>
-             <img src="bermudas.jpg" alt="" height="300" width="400">
-             <p>Camisas: 15 &euro;</p> 
-             <img src="0fe2e1fc5015098312d6e5b6ac88199f.jpg" alt="" height="400" width="500">
-             <h2>Sapatos:</h2>
-             <p>Air Force: 90&euro;</p>
-             <img src="br-11134207-7r98o-lo2wos15230s23.jpg" alt="" height="300" width="400">
-             <p>Cocos: 58&euro;</p>
-             <img src="Sapato-de-sola-grossa-de-couro-masculino-bota-de-trabalho-dedo-do-p-redondo-casual-vers.jpg_.avif" alt=""
-             height="300" width="400">
-              
-
-        
+            <h2>Por que escolher a nossa Boutique?</h2>
+            <p>Porque temos boas peças de roupa que combinam
+            para qualquer ocasião. 🫡🫡</p>
         </section>
 
-        
-           
+        <section class="produto">
+            <h2>Temos roupas como:</h2>
+            <div class="grelha">
+            <article class="cartao">
+                <img src="IMAGENS/modern-men-fashion-retail-boutique-store_670382-83757.avif" alt="Fatos elegantes expostos em manequins">
+                <h3>Fatos para ocasião</h3>
+                <p class="preco">13 200 CVE</p>
+            </article>
+            <article class="cartao">
+                <img src="IMAGENS/OIP.webp" alt="Calças jeans largas cinzentas">
+                <h3>Calças</h3>
+                <p class="preco">1 800 CVE</p>
+            </article>
+            <article class="cartao">
+                <img src="IMAGENS/bermudas.jpg" alt="Bermudas nas cores castanho e cinzento">
+                <h3>Bermudas</h3>
+                <p class="preco">500 CVE</p>
+            </article>
+            <article class="cartao">
+                <img src="IMAGENS/0fe2e1fc5015098312d6e5b6ac88199f.jpg" alt="Camisetas de várias marcas">
+                <h3>Camisas</h3>
+                <p class="preco">800 CVE</p>
+            </article>
+            </div>
+            <p><a href="roupas.html#simulador">Faça já o seu orçamento</a></p>
+        </section>
 
+        <section class="produto">
+            <h2>Sapatos:</h2>
+            <div class="grelha">
+            <article class="cartao">
+                <img src="IMAGENS/br-11134207-7r98o-lo2wos15230s23.jpg" alt="Ténis Air Force pretos">
+                <h3>Air Force</h3>
+                <p class="preco">9 900 CVE</p>
+            </article>
+            <article class="cartao">
+                <img src="IMAGENS/Sapato-de-sola-grossa-de-couro-masculino-bota-de-trabalho-dedo-do-p-redondo-casual-vers.jpg_.avif" alt="Sapatos de couro castanhos com sola grossa">
+                <h3>Cocos</h3>
+                <p class="preco">6 400 CVE</p>
+            </article>
+            </div>
+        </section>
     </main>
-    <footer>      <!--rodape da pagina-->
-            <p>&copy; 2026 Boutique Elizeu. </p>
-            <ul>
-                <li>E-mail <a href="netconnct@exemplo.cv">netconnct@exemplo.cv</a> </li>
-                <li>Telfone:<a href="tel:+2385827753">+2385827753</a></li>
-                <li>Instagram:<a href="@boutique_elizeu">boutique_elizeu</a></li>
-                <li>Morada: Safende, Praia, Ilha de Santiago, Cabo Verde</li>
-            </ul>
-        </footer>
+
+    <footer>
+        <!-- rodapé da página -->
+        <p>&copy; 2026 Boutique Elizeu.</p>
+        <ul>
+            <li>E-mail: <a href="mailto:netconnct@exemplo.cv">netconnct@exemplo.cv</a></li>
+            <li>Telefone: <a href="tel:+2385827753">+238 582 7753</a></li>
+            <li>Instagram: <a href="https://www.instagram.com/boutique_elizeu">@boutique_elizeu</a></li>
+            <li>Morada: Safende, Praia, Ilha de Santiago, Cabo Verde</li>
+        </ul>
+    </footer>
 </body>
 </html>

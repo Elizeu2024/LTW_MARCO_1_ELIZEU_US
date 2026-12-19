@@ -1,0 +1,395 @@
+/* 1. VARIÁVEIS */
+:root {
+  --cor-fundo: #f5f5f5;
+  --cor-escura: #1c1c1c;          /* cabeçalho e rodapé */
+  --cor-destaque: #d4af37;        /* dourado */
+  --cor-destaque-escuro: #6b5200; /* dourado escuro: legível sobre fundo claro */
+  --cor-texto: #222222;
+  --cor-branco: #ffffff;
+  --cor-erro: #b00020;
+  --cor-sucesso: #1b5e20;
+  --cor-borda: #999999;
+  --fonte: Arial, Helvetica, sans-serif;
+  --raio: 8px;
+  --sombra: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* 2. BASE */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fonte);
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+main a {
+  color: var(--cor-destaque-escuro);
+  font-weight: bold;
+}
+
+/* Foco visível para quem navega com o teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+video:focus-visible {
+  outline: 3px solid var(--cor-escura);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--cor-destaque);
+}
+
+/* Link "Saltar para o conteúdo" (só aparece com o teclado) */
+.saltar {
+  position: absolute;
+  left: -999px;
+  top: 8px;
+  background: var(--cor-destaque);
+  color: var(--cor-escura);
+  padding: 8px 14px;
+  border-radius: var(--raio);
+  font-weight: bold;
+  z-index: 10;
+}
+.saltar:focus {
+  left: 8px;
+}
+
+/* 3. CABEÇALHO E MENU */
+header {
+  background-color: var(--cor-escura);
+  color: var(--cor-branco);
+  text-align: center;
+  padding: 24px 16px;
+}
+
+header h1 {
+  margin: 0 0 12px;
+  color: var(--cor-destaque);
+}
+
+header p {
+  margin: 12px 0 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 16px;
+}
+
+nav a {
+  display: block;
+  color: var(--cor-branco);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: var(--raio);
+  transition: background-color 0.3s;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  background-color: var(--cor-destaque);
+  color: var(--cor-escura);
+}
+
+.banner {
+  width: 100%;
+  max-width: 600px;
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+  margin: 16px auto 0;
+  border-radius: var(--raio);
+}
+
+/* 4. CONTEÚDO PRINCIPAL E PRODUTOS */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+main:focus {
+  outline: none;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+/* Grelha de produtos: cria colunas automaticamente conforme a largura */
+.grelha {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.cartao {
+  background-color: var(--cor-branco);
+  border: 1px solid #dddddd;
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  overflow: hidden;
+  padding-bottom: 14px;
+  text-align: center;
+  transition: transform .3s, box-shadow .3s;
+}
+.cartao:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18pxrgba(0, 0, 0, 0.25);
+}
+
+.cartao img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.cartao h3 {
+  margin: 12px 8px 4px;
+}
+
+.preco {
+  margin: 0;
+  font-weight: bold;
+  color: var(--cor-destaque-escuro);
+}
+
+.video {
+  width: 100%;
+  max-width: 640px;
+  border-radius: var(--raio);
+}
+
+/* Contactos: duas colunas em ecrãs grandes */
+.duas-colunas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.lista-simples {
+  list-style: none;
+  padding: 0;
+}
+
+.lista-simples li {
+  padding: 6px 0;
+}
+
+/* 5. TABELAS */
+.tabela-scroll {
+  overflow-x: auto; /* a tabela rola dentro da caixa, a página não */
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: var(--cor-branco);
+}
+
+th, td {
+  border: 1px solid var(--cor-borda);
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: var(--cor-escura);
+  color: var(--cor-branco);
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f0f0f0;
+}
+
+/* 6. FORMULÁRIOS E BOTÕES */
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  color: var(--cor-texto);
+  background-color: var(--cor-branco);
+  border: 1px solid #767676;
+  border-radius: var(--raio);
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+[aria-invalid="true"] {
+  border: 2px solid var(--cor-erro);
+}
+
+.erro {
+  margin: 0;
+  color: var(--cor-erro);
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.estado {
+  margin: 12px 0 0;
+  font-weight: bold;
+  color: var(--cor-sucesso);
+}
+
+.botao {
+  display: inline-block;
+  padding: 10px 20px;
+  font: inherit;
+  font-weight: bold;
+  color: var(--cor-escura);
+  background-color: var(--cor-destaque);
+  border: 2px solid var(--cor-destaque);
+  border-radius: var(--raio);
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.botao:hover {
+  background-color: var(--cor-escura);
+  color: var(--cor-destaque);
+}
+
+.botao-secundario {
+  background-color: transparent;
+  border-color: var(--cor-escura);
+}
+
+/* 7. SIMULADOR DE ORÇAMENTO */
+.simulador {
+  background-color: var(--cor-branco);
+  border: 1px solid #dddddd;
+  border-top: 4px solid var(--cor-destaque);
+  border-radius: var(--raio);
+  padding: 20px;
+}
+
+.form-orcamento {
+  max-width: 480px;
+  margin-bottom: 20px;
+}
+
+.resumo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 16px;
+  max-width: 480px;
+  margin: 16px 0;
+}
+
+.resumo dt,
+.resumo dd {
+  margin: 0;
+}
+
+.resumo dd {
+  text-align: right;
+  font-weight: bold;
+}
+
+.resumo .total {
+  font-size: 1.2rem;
+  border-top: 2px solid var(--cor-escura);
+  padding-top: 6px;
+}
+
+/* 8. RODAPÉ */
+footer {
+  background-color: var(--cor-escura);
+  color: var(--cor-branco);
+  text-align: center;
+  padding: 24px 16px;
+}
+
+footer p {
+  margin: 0 0 12px;
+}
+
+footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+footer a {
+  color: var(--cor-destaque);
+}
+
+/* 9. RESPONSIVO */
+@media (max-width: 600px) {
+  main {
+    padding: 14px;
+  }
+
+  .grelha {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .cartao img {
+    height: 150px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .simulador {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .grelha {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Respeitar quem pede menos animações */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

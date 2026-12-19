@@ -1,65 +1,21 @@
-# Marco 1 - Projeto de Linguagem e Tecnologias Web
+# Boutique Elizeu - Projeto de Linguagem e Tecnologias Web
 
-## 1. Identificação
-- **Nome:** [Elizeu Semedo Gonçalves]
-- **Número de aluno:** [7662]
-- **Negócio/serviço:** Boutique Elizeu - Loja de Roupas e Sapatos
-- **Tema:** Site de apresentação e pedidos de reserva de uma boutique de moda em Cabo Verde
+Marco 1 (resumo)
 
-## 2. Descrição do negócio
-A Boutique Elizeu é uma loja de roupas e sapatos situada em [Safende, Praia, SAntiago], em Cabo Verde.
-Oferece vestuário masculino, feminino e infantil, calçado e acessórios. Combina marcas
-internacionais com peças de estilo local, a preços acessíveis. Atende clientes na loja
-e através de reservas feitas por telefone, WhatsApp ou formulário.
+- Estudante: Elizeu Semedo Gonçalves (n.º 7662)
+- Empresa: Boutique Elizeu, um lugar de tecidos e sapatos em Safende, Praia, Santiago (Cabo Verde)
+- Páginas: `index.html`, `roupas.html`, `sapatos.html`, `sobre.html`, `contacto.html`, com o mesmo menu a flutuar em todas
+- Necessidades cruciais: inventário com imagens, grade de horários, formulário de pedido, filmagem de apresentação e site que muda e alcança todos
 
-## 3. Público-alvo
-- Jovens e adultos de [praia/Santiago] que procuram roupa e calçado atuais.
-- Famílias que compram para crianças e para ocasiões como batizados, casamentos e festas.
-- Emigrantes e clientes de outras ilhas que querem reservar peças à distância.
+# Quem vai gostar
+- Rapazes e moças da Praia/Santiago que buscam tendências em tecidos e calçados.
+- Grupos familiares que compram vestuário para pequenos e para momentos como celebrações, uniões e festas.
+- Pessoas que vivem longe e clientes de outras ilhas que desejam reservar sem sair de onde estão.
 
-## 4. Objetivos do site
-1. Dar a conhecer os produtos, as coleções e as novidades da boutique.
-2. Facilitar o contacto com os clientes (telefone, WhatsApp, localização e horário).
-3. Receber pedidos de reserva através de um formulário online.
+# O que este lugar digital vai fazer
+1. Mostrar os artigos, as novas linhas e as novidades que chegam.
+2. Tornar mais fácil a conversa com quem nos visita (telefone, endereço e horas de abertura).
+3. Aceitar pedidos de reserva por meio de um formulário.
 
-## 5. Requisitos funcionais
-| N.º | Requisito | Página |
-|-----|-----------|--------|
-| RF1 | Mostrar o catálogo de roupas com imagens | roupas.html |
-| RF2 | Mostrar o catálogo de sapatos com imagens | sapatos.html |
-| RF3 | Mostrar a tabela de preços e de tamanhos de roupas | roupas.html |
-| RF4 | Mostrar a tabela de preços e de tamanhos de sapatos | sapatos.html |
-| RF5 | Permitir fazer um pedido de reserva através de um formulário | contacto.html |
-| RF6 | Mostrar contactos, morada, horário e mapa | contacto.html |
-| RF7 | Apresentar a história da boutique e a equipa | sobre.html |
-| RF8 | Reproduzir um vídeo de apresentação da loja | index.html |
-
-## 6. Requisitos não funcionais
-1. **Responsivo:** o site deve adaptar-se a telemóveis, tablets e computadores.
-2. **Desempenho:** imagens otimizadas para carregar rapidamente.
-3. **Acessibilidade:** texto alternativo nas imagens e contraste adequado entre texto e fundo.
-4. **Usabilidade:** menu igual e visível em todas as páginas.
-
-## 7. Mapa do site
-- Início (index.html)
-- Roupas (roupas.html)
-- Sapatos (sapatos.html)
-- Sobre nós (sobre.html)
-- Contacto (contacto.html)
-
-**Menu (em todas as páginas):** Início | Roupas | Sapatos | Sobre nós | Contacto
-
-## 8. Conteúdos previstos
-| Página | Textos | Imagens | Áudio/Vídeo | Tabelas | Formulário |
-|--------|--------|---------|-------------|---------|------------|
-| index.html | Boas-vindas e novidades | Logótipo e foto da loja | Vídeo de apresentação | - | - |
-| roupas.html | Descrição das peças por categoria | Fotos de roupa masculina, feminina e infantil | - | Tabela de preços e tamanhos | - |
-| sapatos.html | Descrição dos modelos | Fotos de sapatos | - | Tabela de preços e numeração | - |
-| sobre.html | História da boutique e equipa | Fotos da loja e da equipa | Áudio de apresentação (opcional) | - | - |
-| contacto.html | Morada, telefone e horário | Mapa da localização | - | Tabela de horário | Nome, contacto, produto, tamanho, cor, mensagem |
-
-
-## 9. Declaração de uso de IA
-Utilizei o Claude (IA) para esclarecer dúvidas sobre as tags HTML de tabelas
-(`tr`, `td`, `th`) e para organizar a estrutura deste documento. O negócio, os
-conteúdos e as decisões do projeto foram definidos e revistos por mim.
+# Como a inteligência artificial ajudou
+Usei o Claude para desvendar mistérios sobre caixas em HTML e arrumar a papelada. O negócio e tudo o que aqui vê fui eu que pensei. E auqi neste marco 2 fiz algumas alterações que não tinha adicionado no marco 1, e vou ser bem sincero usei a IA e o YOUTUBE  e as aulas que o nosso docente nos deu para terminar esse narco, espero que o meu professor Adelcides Semedo me entenda.

@@ -1,47 +1,118 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Roupas | Boutique Elizeu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
+    <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
     <header>
-       
-            <h1>Boutique Elizeu</h1>
-         <nav>
-
+        <h1>Boutique Elizeu</h1>
+        <nav aria-label="Menu principal">
             <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="sapatos.html">Sapatos</a></li>
-            <li><a href="roupas.html">Roupas</a></li>
-            <li><a href="sobre.html">Sobre Nós</a></li>
-            <li><a href="Contactos">Contactos</a></li>
-           
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sapatos.html">Sapatos</a></li>
+                <li><a href="roupas.html" aria-current="page">Roupas</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="contacto.html">Contactos</a></li>
             </ul>
         </nav>
-         <p>Uma loja para deixar os nossos cleintes bem charmoso😎😎</p>
-
+        <p>Uma loja para deixar os nossos clientes bem charmosos 😎😎</p>
     </header>
-        <main>
-            <section>
-                <h1>Temos Rouspas como:</h1>
-                <p>Calças: 16 &euro;</p>
-                <img src="OIP.webp" alt="" height="400" width="500">
-                <p>Bermudas: 8&euro;</p>
-                <img src="bermudas.jpg" alt="" height="300" width="400">
-                <p>Camisas: 15 &euro;</p> 
-                <img src="0fe2e1fc5015098312d6e5b6ac88199f.jpg" alt="" height="400" width="500">
-            </section>
-        </main>
-              <footer>      <!--rodape da pagina-->
-            <p>&copy; 2026 Boutique Elizeu. </p>
-            <ul>
-                <li>E-mail <a href="netconnct@exemplo.cv">netconnct@exemplo.cv</a> </li>
-                <li>Telfone:<a href="tel:+2385827753">+2385827753</a></li>
-                <li>Instagram:<a href="@boutique_elizeu">boutique_elizeu</a></li>
-                <li>Morada: Safende, Praia, Ilha de Santiago, Cabo Verde</li>
-            </ul>
-        </footer>
+
+    <main id="conteudo" tabindex="-1">
+        <section class="produto">
+            <h1>Temos roupas como:</h1>
+            <div class="grelha">
+            <article class="cartao">
+                <img src="IMAGENS/modern-men-fashion-retail-boutique-store_670382-83757.avif" alt="Fatos elegantes expostos em manequins">
+                <h3>Fatos para ocasião</h3>
+                <p class="preco">13 200 CVE</p>
+            </article>
+            <article class="cartao">
+                <img src="IMAGENS/OIP.webp" alt="Calças jeans largas cinzentas">
+                <h3>Calças</h3>
+                <p class="preco">1 800 CVE</p>
+            </article>
+            <article class="cartao">
+                <img src="IMAGENS/bermudas.jpg" alt="Bermudas nas cores castanho e cinzento">
+                <h3>Bermudas</h3>
+                <p class="preco">500 CVE</p>
+            </article>
+            <article class="cartao">
+                <img src="IMAGENS/0fe2e1fc5015098312d6e5b6ac88199f.jpg" alt="Camisetas de várias marcas">
+                <h3>Camisas</h3>
+                <p class="preco">800 CVE</p>
+            </article>
+            </div>
+        </section>
+
+        <section id="simulador" class="simulador" aria-labelledby="titulo-simulador">
+            <h2 id="titulo-simulador">Simulador de orçamento</h2>
+            <p>Escolha um artigo, indique a quantidade (1 a 20) e adicione ao orçamento.
+            Compras a partir de 1&nbsp;000 CVE têm 10&nbsp;% de desconto.</p>
+
+            <form id="form-orcamento" class="form-orcamento" novalidate>
+                <div class="campo">
+                    <label for="item">Artigo</label>
+                    <select id="item" name="item" aria-describedby="erro-item">
+                        <option value="">-- Escolha um artigo --</option>
+                    </select>
+                    <p class="erro" id="erro-item" aria-live="polite"></p>
+                </div>
+
+                <div class="campo">
+                    <label for="quantidade">Quantidade (1 a 20)</label>
+                    <input type="text" id="quantidade" name="quantidade" value="1"
+                           inputmode="numeric" aria-describedby="erro-quantidade">
+                    <p class="erro" id="erro-quantidade" aria-live="polite"></p>
+                </div>
+
+                <button type="submit" class="botao">Adicionar ao orçamento</button>
+            </form>
+
+            <p class="estado" id="estado-orcamento" aria-live="polite"></p>
+
+            <div class="tabela-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Código</th>
+                            <th scope="col">Artigo</th>
+                            <th scope="col">Preço unitário</th>
+                            <th scope="col">Quantidade</th>
+                            <th scope="col">Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody id="linhas-orcamento"></tbody>
+                </table>
+            </div>
+
+            <dl class="resumo">
+                <dt>Total bruto</dt>
+                <dd id="total-bruto">0 CVE</dd>
+                <dt>Desconto (10 % a partir de 1&nbsp;000 CVE)</dt>
+                <dd id="desconto">- 0 CVE</dd>
+                <dt class="total">Valor a pagar</dt>
+                <dd class="total" id="a-pagar">0 CVE</dd>
+            </dl>
+
+            <button type="button" id="limpar-orcamento" class="botao botao-secundario">Limpar orçamento</button>
+        </section>
+    </main>
+
+    <footer>
+        <!-- rodapé da página -->
+        <p>&copy; 2026 Boutique Elizeu.</p>
+        <ul>
+            <li>E-mail: <a href="mailto:netconnct@exemplo.cv">netconnct@exemplo.cv</a></li>
+            <li>Telefone: <a href="tel:+2385827753">+238 582 7753</a></li>
+            <li>Instagram: <a href="https://www.instagram.com/boutique_elizeu">@boutique_elizeu</a></li>
+            <li>Morada: Safende, Praia, Ilha de Santiago, Cabo Verde</li>
+        </ul>
+    </footer>
 </body>
 </html>

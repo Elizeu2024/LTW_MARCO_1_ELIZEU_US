@@ -1,46 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sapatos | Boutique Elizeu</title>
-
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
     <header>
-        
         <h1>Boutique Elizeu</h1>
-          <nav>
-
+        <nav aria-label="Menu principal">
             <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="sapatos.html">Sapatos</a></li>
-            <li><a href="roupas.html">Roupas</a></li>
-            <li><a href="sobre.html">Sobre Nós</a></li>
-            <li><a href="Contactos">Contactos</a></li>
-           
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sapatos.html" aria-current="page">Sapatos</a></li>
+                <li><a href="roupas.html">Roupas</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="contacto.html">Contactos</a></li>
             </ul>
         </nav>
-        <p>Uma loja para deixar os nossos cleintes bem charmoso😎😎</p>
-        <section>
-            <h1>Temos Sapatos como:</h1>
-             <p>Air Force na cor Preta: 90&euro;</p>
-             <img src="br-11134207-7r98o-lo2wos15230s23.jpg" alt="" height="300" width="400">
-             <p>Air Force na cor branca: 92&euro;</p>
-             <img src="br-11134207-7r98o-lq3ltnyyv5dv8b.jpg" alt="" height="300" width="300">
-             <p>Cocos: 58&euro;</p>
-             <img src="Sapato-de-sola-grossa-de-couro-masculino-bota-de-trabalho-dedo-do-p-redondo-casual-vers.jpg_.avif" alt=""
-             height="300" width="400">
+        <p>Uma loja para deixar os nossos clientes bem charmosos 😎😎</p>
+    </header>
+
+    <main id="conteudo" tabindex="-1">
+        <section class="produto">
+            <h1>Temos sapatos como:</h1>
+            <div class="grelha">
+            <article class="cartao">
+                <img src="IMAGENS/br-11134207-7r98o-lo2wos15230s23.jpg" alt="Ténis Air Force pretos">
+                <h3>Air Force na cor preta</h3>
+                <p class="preco">9 900 CVE</p>
+            </article>
+            <article class="cartao">
+                <img src="IMAGENS/br-11134207-7r98o-lq3ltnyyv5dv8b.jpg" alt="Ténis Air Force brancos">
+                <h3>Air Force na cor branca</h3>
+                <p class="preco">10 150 CVE</p>
+            </article>
+            <article class="cartao">
+                <img src="IMAGENS/Sapato-de-sola-grossa-de-couro-masculino-bota-de-trabalho-dedo-do-p-redondo-casual-vers.jpg_.avif" alt="Sapatos de couro castanhos com sola grossa">
+                <h3>Cocos</h3>
+                <p class="preco">6 400 CVE</p>
+            </article>
+            </div>
+            <p><a href="roupas.html#simulador">Faça já o seu orçamento</a></p>
         </section>
     </main>
-    <footer>      <!--rodape da pagina-->
-            <p>&copy; 2026 Boutique Elizeu. </p>
-            <ul>
-                <li>E-mail <a href="netconnct@exemplo.cv">netconnct@exemplo.cv</a> </li>
-                <li>Telfone:<a href="tel:+2385827753">+2385827753</a></li>
-                <li>Instagram:<a href="@boutique_elizeu">boutique_elizeu</a></li>
-                <li>Morada: Safende, Praia, Ilha de Santiago, Cabo Verde</li>
-            </ul>
-        </footer>
+
+    <footer>
+        <!-- rodapé da página -->
+        <p>&copy; 2026 Boutique Elizeu.</p>
+        <ul>
+            <li>E-mail: <a href="mailto:netconnct@exemplo.cv">netconnct@exemplo.cv</a></li>
+            <li>Telefone: <a href="tel:+2385827753">+238 582 7753</a></li>
+            <li>Instagram: <a href="https://www.instagram.com/boutique_elizeu">@boutique_elizeu</a></li>
+            <li>Morada: Safende, Praia, Ilha de Santiago, Cabo Verde</li>
+        </ul>
+    </footer>
 </body>
 </html>
